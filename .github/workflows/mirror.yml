@@ -38,7 +38,7 @@ jobs:
         run: echo "::warning::MIRROR_SSH secret not set" && exit 1
         
       - name: ⤵️ Checkout source repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: { fetch-depth: 0 }
           
       - name: 🔁 Mirror repository to target
