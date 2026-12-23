@@ -36,6 +36,8 @@
 </section>
 
 <section class="summary">
+  <h3>Hosted instance</h3>
+  <p>The nettools.techsentinel.fr instance is operated as a personal project by Julien CRINON. The <a href="https://techsentinel.fr/mentions-legales">operator's legal contact details</a> are available separately from the original software's authorship and MIT license.</p>
   <h3>Summary</h3>
   <p>
     Networking Toolbox is open source software licensed under the MIT License. We respect your privacy and process most

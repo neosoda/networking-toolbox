@@ -13,10 +13,7 @@
 <div class="hero">
   <h2>Privacy Policy</h2>
   <p class="lead">
-    Your privacy matters. Actually, that's one of the reasons that I built this (and my other apps). I believe you
-    should have total transparency of how an app works (e.g. access to it's code), and full control over your data. So,
-    weather you're self-hosting Networking Toolbox, or using the public instance, you can be sure that your data is
-    handled with care.
+    This policy concerns the instance at nettools.techsentinel.fr, operated personally by Julien CRINON. For privacy requests, contact <a href="mailto:contact@techsentinel.fr">contact@techsentinel.fr</a>. Operator contact details are available in the <a href="/about/legal">legal information</a>.
   </p>
 
   <h3>Principles</h3>
@@ -24,7 +21,7 @@
     <li>We only collect the minimum data needed for things to work</li>
     <li>We never store anything which isn't 100% necessary</li>
     <li>Any stored data stays local in your browser or is encrypted with your own key (we can't access it)</li>
-    <li>We don't use cookies or tracking of any kind</li>
+    <li>Analytics may be enabled by the instance operator</li>
     <li>We never share your data with anyone else</li>
     <li>We're transparent about what's collected, stored, used and why</li>
     <li>Our code is fully open source, so you can verify our claims for yourself</li>
@@ -57,7 +54,7 @@
     <li>Only the specific domain or IP address you enter is sent to our server</li>
     <li>Data is processed in real-time and not stored permanently</li>
     <li>Requests may be temporarily logged for debugging purposes (logs are automatically purged)</li>
-    <li>No personally identifiable information is collected</li>
+    <li>Network identifiers and technical logs may constitute personal data</li>
   </ul>
 </section>
 
@@ -130,13 +127,13 @@
     This privacy policy may be updated occasionally. Significant changes will be noted in the
     <a href={site.repo + '/blob/main/CHANGELOG.md'} rel="noopener noreferrer" target="_blank">changelog</a>.
   </p>
-  <p class="updated">Last updated: January 2025</p>
+  <p class="updated">Last updated: December 2026</p>
 </section>
 
 <section class="contact">
   <h3>Questions?</h3>
   <p>
-    If you have questions about this privacy policy, please open an issue on
+    For questions about the original software, you may open an issue on
     <a href={site.repo + '/issues'} rel="noopener noreferrer" target="_blank">GitHub</a>.
   </p>
 </section>
