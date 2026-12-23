@@ -173,7 +173,7 @@ jobs:
 
   e2e-tests:
     name: E2E Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       NODE_OPTIONS: "--max_old_space_size=8192"
       ENABLE_CODECOV: ${{ secrets.CODECOV_TOKEN != '' }}
