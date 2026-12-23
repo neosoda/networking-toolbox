@@ -31,9 +31,11 @@ jobs:
         continue-on-error: true
 
       - name: Create archives
+        env:
+          REF_NAME: ${{ github.ref_name }}
         run: |
           mkdir -p dist
-          tar -czf dist/networking-toolbox-${{ github.ref_name }}.tar.gz \
+          tar -czf dist/networking-toolbox-${REF_NAME}.tar.gz \
             --exclude=node_modules \
             --exclude=.git \
             --exclude=.github \
@@ -43,7 +45,7 @@ jobs:
             --exclude=dist \
             .
 
-          zip -r dist/networking-toolbox-${{ github.ref_name }}.zip . \
+          zip -r dist/networking-toolbox-${REF_NAME}.zip . \
             -x "node_modules/*" \
             -x ".git/*" \
             -x ".github/*" \

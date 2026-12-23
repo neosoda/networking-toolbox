@@ -44,17 +44,20 @@ jobs:
 
       - name: 🏷️ Determine tags
         id: tags
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+          REF_NAME: ${{ github.ref_name }}
         run: |
           TAGS=""
           REPO_LOWER=$(echo "${{ env.REPO_NAME }}" | tr '[:upper:]' '[:lower:]')
 
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" && -n "${{ inputs.tag }}" ]]; then
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && -n "$INPUT_TAG" ]]; then
             # Manual dispatch with custom tag
-            TAG="${{ inputs.tag }}"
+            TAG="$INPUT_TAG"
             TAGS="docker.io/${REPO_LOWER}:${TAG},ghcr.io/${REPO_LOWER}:${TAG}"
           elif [[ "${{ github.ref_type }}" == "tag" ]]; then
             # Git tag push
-            TAG="${{ github.ref_name }}"
+            TAG="$REF_NAME"
             TAG="${TAG#v}"  # Remove v prefix
             TAGS="docker.io/${REPO_LOWER}:${TAG},ghcr.io/${REPO_LOWER}:${TAG}"
           elif [[ "${{ github.ref }}" == "refs/heads/main" ]]; then
